@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Concurso Agrinho</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f9f4;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            background: #ffffff;
+            margin: 0 auto;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-top: 8px solid #2e7d32; /* Verde sustentável */
+        }
+        h1 {
+            color: #2e7d32;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        p.subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #444;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #2e7d32;
+            outline: none;
+            background-color: #f9fff9;
+        }
+        .radio-group {
+            margin-top: 5px;
+        }
+        .radio-group label {
+            display: inline-block;
+            font-weight: normal;
+            margin-right: 15px;
+            cursor: pointer;
+        }
+        button {
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 4px;
+            width: 100%;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background-color: #1b5e20;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Concurso Agrinho</h1>
+    <p class="subtitle">Preencha os campos abaixo para submeter o seu projeto ou redação.</p>
+    
+    <form action="#" method="POST">
+        
+        <div class="form-group">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail de Contato:</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@escola.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="escola">Nome da Escola:</label>
+            <input type="text" id="escola" name="escola" placeholder="Nome da instituição de ensino" required>
+        </div>
+
+        <div class="form-group">
+            <label for="categoria">Categoria do Projeto:</label>
+            <select id="categoria" name="categoria" required>
+                <option value="" disabled selected>Selecione uma opção</option>
+                <option value="desenho">Desenho (Educação Infantil / 1º ano)</option>
+                <option value="redacao">Redação (Ensino Fundamental / Médio)</option>
+                <option value="experiencia_pedagogica">Experiência Pedagógica (Professores)</option>
+                <option value="escola_agrinho">Escola Agrinho</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="titulo">Título do Trabalho:</label>
+            <input type="text" id="titulo" name="titulo" placeholder="Ex: O uso consciente da água no campo" required>
+        </div>
+
+        <div class="form-group">
+            <label for="resumo">Breve Resumo do Projeto/Redação:</label>
+            <textarea id="resumo" name="resumo" rows="5" placeholder="Descreva em poucas palavras o objetivo do seu trabalho..." required></textarea>
+        </div>
+
+        <div class="form-group radio-group">
+            <label>Você autoriza o uso de imagem e do projeto para fins educativos do Agrinho?</label>
+            <label><input type="radio" name="autorizacao" value="sim" required> Sim</label>
+            <label><input type="radio" name="autorizacao" value="nao"> Não</label>
+        </div>
+
+        <button type="submit">Enviar Inscrição</button>
+        
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2026 Concurso Agrinho - Sistema de Envio de Projetos Simplificado.</p>
+</footer>
+
+</body>
+</html>
